@@ -8,6 +8,41 @@
       content="United support demo site with Amazon Connect chat widget."
     />
     <title>United Support</title>
+    <script type="text/javascript">
+      (function (w, d, x, id) {
+        var s = d.createElement("script");
+        s.src =
+          "https://mrinalproject.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js";
+        s.async = 1;
+        s.id = id;
+        d.getElementsByTagName("head")[0].appendChild(s);
+        w[x] =
+          w[x] ||
+          function () {
+            (w[x].ac = w[x].ac || []).push(arguments);
+          };
+      })(
+        window,
+        document,
+        "amazon_connect",
+        "4b2735fb-78f4-4b2f-9040-942836ee6b60"
+      );
+      amazon_connect("styles", {
+        iconType: "CHAT",
+        openChat: { color: "#ffffff", backgroundColor: "#123456" },
+        closeChat: { color: "#ffffff", backgroundColor: "#123456" }
+      });
+      amazon_connect(
+        "snippetId",
+        "QVFJREFIZ1NqZWV5MTExbXUwZXRHZUlvQ2NPT3RQZ1k4bTl0VDhTaTZYcy9YcFVCVHdFS2hLUTQ1Y296dG1kWlV4R21tOEppQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNNnlITEJxN3BvaTJVOFR5NUFnRVFnQ3YyOHpuY2V4SHlSSCtqL0s2SUdyeG9YQ1VNUFVZdlAycjVnblpCckFRSGxaQ0JrbzNWS2hJekphL3k6OjJ2dVNDc1owT1RybStRa3c4TlBFRnN0ZXh1R3RuWjNHR3hiY0ZXNTNHZVJTcmIreEs1YUVMSVFVZWlQc0h4OHlZY3NSaDVDZ1FLb0RPNFNtdWhxV1B1SzRMeUsxSkJ6dTFER0luSndjKzM5WWFsUEdBL1VDOWpZMEoxQTZacTlnNlc2NkpyU3lQMVU3UjBPckxJOTNOZEZ4RS9IckhyMD0="
+      );
+      amazon_connect("supportedMessagingContentTypes", [
+        "text/plain",
+        "text/markdown",
+        "application/vnd.amazonaws.connect.message.interactive",
+        "application/vnd.amazonaws.connect.message.interactive.response"
+      ]);
+    </script>
   </head>
   <body>
     <div id="root"></div>

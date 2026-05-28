@@ -143,12 +143,12 @@ function App() {
             </p>
           </div>
           <div className="widget-card">
-            <h3>Chat widget coming next</h3>
+            <h3>Chat widget ready</h3>
             <p>
-              Deploy this page first, then use its GitHub Pages domain in the
-              Amazon Connect communications widget allowlist.
+              Use the chat button in the lower-right corner to start a United
+              support conversation.
             </p>
-            <code>https://mrinal-yadav.github.io/united/</code>
+            <code>Try MP123456, then ask to rebook UA102.</code>
           </div>
         </section>
       </main>
